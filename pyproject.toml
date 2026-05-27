@@ -1,0 +1,17 @@
+[project]
+name = "lmp_branding"
+version = "0.2.0"
+description = "LMP branding overrides for Frappe : translations, theming, SSO email mapping, OAuth2 PKCE."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "LMP" }]
+
+dependencies = []
+
+[build-system]
+requires = ["flit_core >=3.4,<4"]
+build-backend = "flit_core.buildapi"
+
+[tool.bench.frappe-dependencies]
+frappe = ">=15.0.0"
